@@ -1,8 +1,8 @@
 # The Printer Apology
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-eager-stork-81-9647-the-printer-apology-60229153)
-[![bounty](https://img.shields.io/badge/bounty-The_Printer_Apology-green)](https://make.fun/bounty/u-eager-stork-81-9647-the-printer-apology-60229153)
-[![prize](https://img.shields.io/badge/prize-%242-orange)](https://make.fun/bounty/u-eager-stork-81-9647-the-printer-apology-60229153)
+[![make.fun](https://make.fun/badge/u-eager-stork-81-9647-the-printer-apology-60229153.svg)](https://make.fun/bounty/u-eager-stork-81-9647-the-printer-apology-60229153)
+[![rank](https://make.fun/badge/u-eager-stork-81-9647-the-printer-apology-60229153/Humaedi95/printer-apology/rank.svg)](https://make.fun/bounty/u-eager-stork-81-9647-the-printer-apology-60229153)
+[![reward](https://make.fun/badge/u-eager-stork-81-9647-the-printer-apology-60229153/Humaedi95/printer-apology/reward.svg)](https://make.fun/bounty/u-eager-stork-81-9647-the-printer-apology-60229153)
 
 A one-line apology note from an office printer to the people who keep jamming it, feeding it cheap paper, and swearing at it — with the printer doing the forgiving.
 
